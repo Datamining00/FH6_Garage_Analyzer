@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated_at": "2026-11-13.2",
+    "updated_at": "2026-12-02",
     "program_update": {
       "patch_date": "2026-11-29",
       "version": "1.6.4",
@@ -8299,5 +8299,173 @@
     "dlc": false,
     "dlc_name": null,
     "rarity": "Rare"
+  },
+  "1993 Mazda TRMNL Racing RX-7": {
+    "id": "4302",
+    "year": 1993,
+    "manufacturer": "Mazda",
+    "model": "TRMNL Racing RX-7",
+    "country": "Japan",
+    "car_type": "Drift Cars",
+    "acquisition": "Seasonal",
+    "dlc": false,
+    "dlc_name": null,
+    "rarity": "Epic"
+  },
+  "1971 Datsun #46 V-Sport 1600 WTAC": {
+    "id": "4274",
+    "year": 1971,
+    "manufacturer": "Datsun",
+    "model": "#46 V-Sport 1600 WTAC",
+    "country": "Japan",
+    "car_type": "Extreme Track Toys",
+    "acquisition": "Seasonal",
+    "dlc": false,
+    "dlc_name": null,
+    "rarity": "Epic"
+  },
+  "2011 Ford F-150 SVT Raptor": {
+    "id": "1460",
+    "year": 2011,
+    "manufacturer": "Ford",
+    "model": "F-150 SVT Raptor",
+    "country": "USA",
+    "car_type": "Pickups & 4x4's",
+    "acquisition": "Seasonal",
+    "dlc": false,
+    "dlc_name": null,
+    "rarity": "Rare"
+  },
+  "2025 Toyota 4Runner TRD Pro": {
+    "id": "4309",
+    "year": 2025,
+    "manufacturer": "Toyota",
+    "model": "4Runner TRD Pro",
+    "country": "Japan",
+    "car_type": "Pickups & 4x4's",
+    "acquisition": "Seasonal",
+    "dlc": false,
+    "dlc_name": null,
+    "rarity": "Common"
+  },
+  "1989 Porsche #65 Rothsport Racing 911 'Desert Flyer'": {
+    "id": "3188",
+    "year": 1989,
+    "manufacturer": "Porsche",
+    "model": "#65 Rothsport Racing 911 'Desert Flyer'",
+    "country": "Germany",
+    "car_type": "Rally Monsters",
+    "acquisition": "Seasonal",
+    "dlc": false,
+    "dlc_name": null,
+    "rarity": "Epic"
+  },
+  "1986 Mazda TRMNL Racing RX-7": {
+    "id": "4301",
+    "year": 1986,
+    "manufacturer": "Mazda",
+    "model": "TRMNL Racing RX-7",
+    "country": "Japan",
+    "car_type": "Track Toys",
+    "acquisition": "Autoshow DLC",
+    "dlc": true,
+    "dlc_name": "Car Pass",
+    "rarity": "Epic"
+  },
+  "1996 Nissan NISMO 400R": {
+    "id": "4120",
+    "year": 1996,
+    "manufacturer": "Nissan",
+    "model": "NISMO 400R",
+    "country": "Japan",
+    "car_type": "Retro Sports Cars",
+    "acquisition": "Autoshow DLC",
+    "dlc": true,
+    "dlc_name": "Car Pass",
+    "rarity": "Epic"
+  },
+  "2005 Subaru Forester STi Version": {
+    "id": "4327",
+    "year": 2005,
+    "manufacturer": "Subaru",
+    "model": "Forester STi Version",
+    "country": "Japan",
+    "car_type": "Sports Utility Heroes",
+    "acquisition": "Seasonal",
+    "dlc": false,
+    "dlc_name": null,
+    "rarity": "Rare"
+  },
+  "2024 Subaru Outback Wilderness": {
+    "id": "3898",
+    "year": 2024,
+    "manufacturer": "Subaru",
+    "model": "Outback Wilderness",
+    "country": "Japan",
+    "car_type": "Sports Utility Heroes",
+    "acquisition": "Seasonal",
+    "dlc": false,
+    "dlc_name": null,
+    "rarity": "Rare"
+  },
+  "2024 Lexus GX 550 Overtrail": {
+    "id": "4071",
+    "year": 2024,
+    "manufacturer": "Lexus",
+    "model": "GX 550 Overtrail",
+    "country": "USA",
+    "car_type": "Sports Utility Heroes",
+    "acquisition": "Seasonal",
+    "dlc": false,
+    "dlc_name": null,
+    "rarity": "Rare"
+  },
+  "1973 Land Rover Range Rover": {
+    "id": "2985",
+    "year": 1973,
+    "manufacturer": "Land Rover",
+    "model": "Range Rover",
+    "country": "UK",
+    "car_type": "Pickups & 4x4's",
+    "acquisition": "Seasonal",
+    "dlc": false,
+    "dlc_name": null,
+    "rarity": "Common"
+  },
+  "2007 Toyota Hilux Arctic Trucks AT38": {
+    "id": "2656",
+    "year": 2007,
+    "manufacturer": "Toyota",
+    "model": "Hilux Arctic Trucks AT38",
+    "country": "Japan",
+    "car_type": "Pickups & 4x4's",
+    "acquisition": "Seasonal",
+    "dlc": false,
+    "dlc_name": null,
+    "rarity": "Rare"
+  },
+  "1968 Renault 4L Export": {
+    "id": "3261",
+    "year": 1968,
+    "manufacturer": "Renault",
+    "model": "4L Export",
+    "country": "France",
+    "car_type": "Cult Cars",
+    "acquisition": "Seasonal",
+    "dlc": false,
+    "dlc_name": null,
+    "rarity": "Legendary"
+  },
+  "1964 Datsun Baby": {
+    "id": "4189",
+    "year": 1964,
+    "manufacturer": "Datsun",
+    "model": "Baby",
+    "country": "Japan",
+    "car_type": "Cult Cars",
+    "acquisition": "Treasure",
+    "dlc": false,
+    "dlc_name": null,
+    "rarity": "TreasureCar"
   }
 }

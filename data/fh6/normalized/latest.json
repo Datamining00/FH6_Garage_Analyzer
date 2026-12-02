@@ -1,16 +1,16 @@
 {
   "schema": "fh6_vehicle_normalized_snapshot_v1",
-  "generated_at": "2026-12-02T06:12:18Z",
+  "generated_at": "2026-12-02T18:35:32Z",
   "source": {
     "kind": "gist_mirror",
     "gist_id": "30fe44689fad7ba5e99e2381927b7730",
     "filename": "FH6_Vehicle_Data.json",
-    "source_sha256": "e7e5134c281b78ea340a6b453a411a48cc86c37cabadb72405f7b501eae44ca2"
+    "source_sha256": "f0203433207332d99dd6c8f09ab530fe8e136cabbbcf8dcc1422b9f205792b8f"
   },
-  "normalized_sha256": "7b6cf8d403064eb6139712314bb2cbdfc33894fe83523675dec43a1f07e2b912",
-  "vehicle_count": 691,
+  "normalized_sha256": "e0cde0ff8bf339e54b7f3cfc95cda3511c857c02d4354299f2465b40e85ff8db",
+  "vehicle_count": 705,
   "source_meta": {
-    "updated_at": "2026-11-13.2",
+    "updated_at": "2026-12-02",
     "program_update": {
       "patch_date": "2026-11-29",
       "version": "1.6.4",
@@ -2359,6 +2359,19 @@
       "rarity": "Rare",
       "year": 1957
     },
+    "1460": {
+      "name": "2011 Ford F-150 SVT Raptor",
+      "id": "1460",
+      "acquisition": "Seasonal",
+      "car_type": "Pickups & 4x4's",
+      "country": "USA",
+      "dlc": false,
+      "dlc_name": null,
+      "manufacturer": "Ford",
+      "model": "F-150 SVT Raptor",
+      "rarity": "Rare",
+      "year": 2011
+    },
     "1477": {
       "name": "2011 Ford Transit SuperSportVan",
       "id": "1477",
@@ -4244,6 +4257,19 @@
       "rarity": "Epic",
       "year": 2017
     },
+    "2656": {
+      "name": "2007 Toyota Hilux Arctic Trucks AT38",
+      "id": "2656",
+      "acquisition": "Seasonal",
+      "car_type": "Pickups & 4x4's",
+      "country": "Japan",
+      "dlc": false,
+      "dlc_name": null,
+      "manufacturer": "Toyota",
+      "model": "Hilux Arctic Trucks AT38",
+      "rarity": "Rare",
+      "year": 2007
+    },
     "2659": {
       "name": "1998 Nissan Silvia K's Aero",
       "id": "2659",
@@ -4685,6 +4711,19 @@
       "model": "812 Superfast",
       "rarity": "Legendary",
       "year": 2017
+    },
+    "2985": {
+      "name": "1973 Land Rover Range Rover",
+      "id": "2985",
+      "acquisition": "Seasonal",
+      "car_type": "Pickups & 4x4's",
+      "country": "UK",
+      "dlc": false,
+      "dlc_name": null,
+      "manufacturer": "Land Rover",
+      "model": "Range Rover",
+      "rarity": "Common",
+      "year": 1973
     },
     "2986": {
       "name": "2014 Mercedes-Benz Unimog U5023",
@@ -5297,6 +5336,19 @@
       "rarity": "Epic",
       "year": 2018
     },
+    "3188": {
+      "name": "1989 Porsche #65 Rothsport Racing 911 'Desert Flyer'",
+      "id": "3188",
+      "acquisition": "Seasonal",
+      "car_type": "Rally Monsters",
+      "country": "Germany",
+      "dlc": false,
+      "dlc_name": null,
+      "manufacturer": "Porsche",
+      "model": "#65 Rothsport Racing 911 'Desert Flyer'",
+      "rarity": "Epic",
+      "year": 1989
+    },
     "3189": {
       "name": "2019 Hennessey Ford F-150 VelociRaptor 6X6",
       "id": "3189",
@@ -5530,6 +5582,19 @@
       "model": "Pulsar GTI-R",
       "rarity": "Rare",
       "year": 1990
+    },
+    "3261": {
+      "name": "1968 Renault 4L Export",
+      "id": "3261",
+      "acquisition": "Seasonal",
+      "car_type": "Cult Cars",
+      "country": "France",
+      "dlc": false,
+      "dlc_name": null,
+      "manufacturer": "Renault",
+      "model": "4L Export",
+      "rarity": "Legendary",
+      "year": 1968
     },
     "3277": {
       "name": "2020 Ford Mustang Shelby GT500",
@@ -7533,6 +7598,19 @@
       "rarity": "Rare",
       "year": 2020
     },
+    "3898": {
+      "name": "2024 Subaru Outback Wilderness",
+      "id": "3898",
+      "acquisition": "Seasonal",
+      "car_type": "Sports Utility Heroes",
+      "country": "Japan",
+      "dlc": false,
+      "dlc_name": null,
+      "manufacturer": "Subaru",
+      "model": "Outback Wilderness",
+      "rarity": "Rare",
+      "year": 2024
+    },
     "3903": {
       "name": "2023 Ford Fiesta ST",
       "id": "3903",
@@ -7936,6 +8014,19 @@
       "rarity": "Rare",
       "year": 1988
     },
+    "4071": {
+      "name": "2024 Lexus GX 550 Overtrail",
+      "id": "4071",
+      "acquisition": "Seasonal",
+      "car_type": "Sports Utility Heroes",
+      "country": "USA",
+      "dlc": false,
+      "dlc_name": null,
+      "manufacturer": "Lexus",
+      "model": "GX 550 Overtrail",
+      "rarity": "Rare",
+      "year": 2024
+    },
     "4081": {
       "name": "2024 Koenigsegg Gemera",
       "id": "4081",
@@ -8052,6 +8143,19 @@
       "model": "Skyline GT-R 40th Anniversary",
       "rarity": "Legendary",
       "year": 1998
+    },
+    "4120": {
+      "name": "1996 Nissan NISMO 400R",
+      "id": "4120",
+      "acquisition": "Autoshow DLC",
+      "car_type": "Retro Sports Cars",
+      "country": "Japan",
+      "dlc": true,
+      "dlc_name": "Car Pass",
+      "manufacturer": "Nissan",
+      "model": "NISMO 400R",
+      "rarity": "Epic",
+      "year": 1996
     },
     "4122": {
       "name": "2025 BMW M4 CS",
@@ -8390,6 +8494,19 @@
       "model": "240Z #5 Rallye",
       "rarity": "Legendary",
       "year": 1972
+    },
+    "4189": {
+      "name": "1964 Datsun Baby",
+      "id": "4189",
+      "acquisition": "Treasure",
+      "car_type": "Cult Cars",
+      "country": "Japan",
+      "dlc": false,
+      "dlc_name": null,
+      "manufacturer": "Datsun",
+      "model": "Baby",
+      "rarity": "TreasureCar",
+      "year": 1964
     },
     "4197": {
       "name": "1994 Mazda MX-5 Miata Forza Edition",
@@ -8833,6 +8950,19 @@
       "rarity": "Epic",
       "year": 2025
     },
+    "4274": {
+      "name": "1971 Datsun #46 V-Sport 1600 WTAC",
+      "id": "4274",
+      "acquisition": "Seasonal",
+      "car_type": "Extreme Track Toys",
+      "country": "Japan",
+      "dlc": false,
+      "dlc_name": null,
+      "manufacturer": "Datsun",
+      "model": "#46 V-Sport 1600 WTAC",
+      "rarity": "Epic",
+      "year": 1971
+    },
     "4277": {
       "name": "1992 Honda #21 Hardrace/JDMYard Civic WTAC",
       "id": "4277",
@@ -8885,6 +9015,32 @@
       "rarity": "HorizonEdition",
       "year": 1994
     },
+    "4301": {
+      "name": "1986 Mazda TRMNL Racing RX-7",
+      "id": "4301",
+      "acquisition": "Autoshow DLC",
+      "car_type": "Track Toys",
+      "country": "Japan",
+      "dlc": true,
+      "dlc_name": "Car Pass",
+      "manufacturer": "Mazda",
+      "model": "TRMNL Racing RX-7",
+      "rarity": "Epic",
+      "year": 1986
+    },
+    "4302": {
+      "name": "1993 Mazda TRMNL Racing RX-7",
+      "id": "4302",
+      "acquisition": "Seasonal",
+      "car_type": "Drift Cars",
+      "country": "Japan",
+      "dlc": false,
+      "dlc_name": null,
+      "manufacturer": "Mazda",
+      "model": "TRMNL Racing RX-7",
+      "rarity": "Epic",
+      "year": 1993
+    },
     "4303": {
       "name": "2012 Nissan GT-R Black Edition R35 (Touge Edition)",
       "id": "4303",
@@ -8897,6 +9053,19 @@
       "model": "GT-R Black Edition R35 (Touge Edition)",
       "rarity": "Legendary",
       "year": 2012
+    },
+    "4309": {
+      "name": "2025 Toyota 4Runner TRD Pro",
+      "id": "4309",
+      "acquisition": "Seasonal",
+      "car_type": "Pickups & 4x4's",
+      "country": "Japan",
+      "dlc": false,
+      "dlc_name": null,
+      "manufacturer": "Toyota",
+      "model": "4Runner TRD Pro",
+      "rarity": "Common",
+      "year": 2025
     },
     "4311": {
       "name": "2025 Citroën Ami",
@@ -8936,6 +9105,19 @@
       "model": "P50 Trolli Edition",
       "rarity": "Legendary",
       "year": 1962
+    },
+    "4327": {
+      "name": "2005 Subaru Forester STi Version",
+      "id": "4327",
+      "acquisition": "Seasonal",
+      "car_type": "Sports Utility Heroes",
+      "country": "Japan",
+      "dlc": false,
+      "dlc_name": null,
+      "manufacturer": "Subaru",
+      "model": "Forester STi Version",
+      "rarity": "Rare",
+      "year": 2005
     },
     "4332": {
       "name": "2005 Toyota Crown Taxi (Traffic)",
