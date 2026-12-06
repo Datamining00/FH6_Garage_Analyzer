@@ -1,0 +1,15 @@
+{
+  "schema": "fh6_vehicle_sync_run_v1",
+  "executed_at": "2026-12-06T04:20:04Z",
+  "source_sha256": "f0203433207332d99dd6c8f09ab530fe8e136cabbbcf8dcc1422b9f205792b8f",
+  "normalized_sha256": "e0cde0ff8bf339e54b7f3cfc95cda3511c857c02d4354299f2465b40e85ff8db",
+  "vehicle_count": 705,
+  "changed": false,
+  "snapshot": "data/fh6/snapshots/by-hash/e0cde0ff8bf339e54b7f3cfc95cda3511c857c02d4354299f2465b40e85ff8db.json",
+  "diff": "data/fh6/diffs/history/2026/12/06/042004Z.json",
+  "diff_counts": {
+    "added": 0,
+    "removed": 0,
+    "modified": 0
+  }
+}
