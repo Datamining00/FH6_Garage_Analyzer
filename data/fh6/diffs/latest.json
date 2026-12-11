@@ -1,6 +1,6 @@
 {
   "schema": "fh6_vehicle_field_diff_v1",
-  "generated_at": "2026-12-10T18:57:33Z",
+  "generated_at": "2026-12-11T02:04:00Z",
   "previous_normalized_sha256": "e0cde0ff8bf339e54b7f3cfc95cda3511c857c02d4354299f2465b40e85ff8db",
   "current_normalized_sha256": "e0cde0ff8bf339e54b7f3cfc95cda3511c857c02d4354299f2465b40e85ff8db",
   "changed": false,
