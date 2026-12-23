@@ -6,6 +6,11 @@
       "version": "1.6.4",
       "comment": "v1.6.4",
       "download_url": "https://github.com/Datamining00/FH6_Garage_Analyzer/releases/latest"
+    },
+    "announcement": {
+      "id": "002",
+      "title": "공지 테스트.",
+      "message": "공지 테스트."
     }
   },
   "1969 Toyota 2000GT": {
