@@ -1,11 +1,11 @@
 {
   "schema": "fh6_vehicle_normalized_snapshot_v1",
-  "generated_at": "2026-12-23T10:56:45Z",
+  "generated_at": "2026-12-23T16:02:10Z",
   "source": {
     "kind": "gist_mirror",
     "gist_id": "30fe44689fad7ba5e99e2381927b7730",
     "filename": "FH6_Vehicle_Data.json",
-    "source_sha256": "f0203433207332d99dd6c8f09ab530fe8e136cabbbcf8dcc1422b9f205792b8f"
+    "source_sha256": "9fc8854605e3de62f76d48a92da5d298d201bbd0fe1094c18c8b4099ee7d3a79"
   },
   "normalized_sha256": "e0cde0ff8bf339e54b7f3cfc95cda3511c857c02d4354299f2465b40e85ff8db",
   "vehicle_count": 705,
@@ -16,6 +16,11 @@
       "version": "1.6.4",
       "comment": "v1.6.4",
       "download_url": "https://github.com/Datamining00/FH6_Garage_Analyzer/releases/latest"
+    },
+    "announcement": {
+      "id": "002",
+      "title": "공지 테스트.",
+      "message": "공지 테스트."
     }
   },
   "vehicles": {
