@@ -1,13 +1,13 @@
 {
   "schema": "fh6_vehicle_normalized_snapshot_v1",
-  "generated_at": "2026-12-28T19:28:51Z",
+  "generated_at": "2026-12-29T04:59:20Z",
   "source": {
     "kind": "gist_mirror",
     "gist_id": "30fe44689fad7ba5e99e2381927b7730",
     "filename": "FH6_Vehicle_Data.json",
-    "source_sha256": "9fc8854605e3de62f76d48a92da5d298d201bbd0fe1094c18c8b4099ee7d3a79"
+    "source_sha256": "20f60bc41a0a769bc9c1b1efdaa69f880adc170e485c452d979f8d9ea724ff89"
   },
-  "normalized_sha256": "e0cde0ff8bf339e54b7f3cfc95cda3511c857c02d4354299f2465b40e85ff8db",
+  "normalized_sha256": "cdbafbee9d98a3cf22a96f013f15c7b818173d70a37532f96b1e64577fc5a0c7",
   "vehicle_count": 705,
   "source_meta": {
     "updated_at": "2026-12-02",
@@ -1646,6 +1646,7 @@
       "dlc_name": null,
       "manufacturer": null,
       "model": null,
+      "obtainable": false,
       "rarity": "Common",
       "year": null
     },
@@ -4311,6 +4312,7 @@
       "dlc_name": null,
       "manufacturer": null,
       "model": "Mazdaspeed 3 (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 2010
     },
@@ -4324,6 +4326,7 @@
       "dlc_name": null,
       "manufacturer": "Mitsubishi",
       "model": "Galant VR-4 (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 1992
     },
@@ -4337,6 +4340,7 @@
       "dlc_name": null,
       "manufacturer": null,
       "model": "Box Truck (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 2014
     },
@@ -4350,6 +4354,7 @@
       "dlc_name": null,
       "manufacturer": null,
       "model": "Bus (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 2014
     },
@@ -4623,6 +4628,7 @@
       "dlc_name": null,
       "manufacturer": null,
       "model": "Flatbed Truck (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 2018
     },
@@ -4636,6 +4642,7 @@
       "dlc_name": null,
       "manufacturer": "Subaru",
       "model": "Legacy B4 GT (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 2005
     },
@@ -6118,6 +6125,7 @@
       "dlc_name": null,
       "manufacturer": "Jeep",
       "model": "Wrangler Rubicon (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 2012
     },
@@ -8185,6 +8193,7 @@
       "dlc_name": null,
       "manufacturer": "Mercedes-Benz",
       "model": "G65 AMG (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 2013
     },
@@ -8198,6 +8207,7 @@
       "dlc_name": null,
       "manufacturer": "Honda",
       "model": "Acty (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 1994
     },
@@ -8211,6 +8221,7 @@
       "dlc_name": null,
       "manufacturer": "Honda",
       "model": "e (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 2022
     },
@@ -8224,6 +8235,7 @@
       "dlc_name": null,
       "manufacturer": "Mitsubishi",
       "model": "Pajero (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 1995
     },
@@ -8237,6 +8249,7 @@
       "dlc_name": null,
       "manufacturer": "Subaru",
       "model": "WRX (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 2022
     },
@@ -8250,6 +8263,7 @@
       "dlc_name": null,
       "manufacturer": "Nissan",
       "model": "Stagea (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 1997
     },
@@ -8653,6 +8667,7 @@
       "dlc_name": null,
       "manufacturer": "Honda",
       "model": "Acty (RakuRaku Express)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 1994
     },
@@ -8757,6 +8772,7 @@
       "dlc_name": null,
       "manufacturer": "Toyota",
       "model": "Sprinter (Touge Edition)",
+      "obtainable": false,
       "rarity": "Legendary",
       "year": 1985
     },
@@ -8770,6 +8786,7 @@
       "dlc_name": null,
       "manufacturer": "Honda",
       "model": "S2000 (Touge Edition)",
+      "obtainable": false,
       "rarity": "Legendary",
       "year": 2003
     },
@@ -8783,6 +8800,7 @@
       "dlc_name": null,
       "manufacturer": "Subaru",
       "model": "Impreza 22B (Touge Edition)",
+      "obtainable": false,
       "rarity": "Legendary",
       "year": 1998
     },
@@ -8848,6 +8866,7 @@
       "dlc_name": null,
       "manufacturer": "Nissan",
       "model": "GT-R Nismo (Unobtainable)",
+      "obtainable": false,
       "rarity": "Epic",
       "year": 2024
     },
@@ -8861,6 +8880,7 @@
       "dlc_name": null,
       "manufacturer": "Porsche",
       "model": "911 GT2 (Unobtainable)",
+      "obtainable": false,
       "rarity": "Epic",
       "year": 1995
     },
@@ -8874,6 +8894,7 @@
       "dlc_name": null,
       "manufacturer": "Toyota",
       "model": "Scallop (Unobtainable)",
+      "obtainable": false,
       "rarity": "Legendary",
       "year": 2026
     },
@@ -9056,6 +9077,7 @@
       "dlc_name": null,
       "manufacturer": "Nissan",
       "model": "GT-R Black Edition R35 (Touge Edition)",
+      "obtainable": false,
       "rarity": "Legendary",
       "year": 2012
     },
@@ -9134,6 +9156,7 @@
       "dlc_name": null,
       "manufacturer": "Toyota",
       "model": "Crown Taxi (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 2005
     },
@@ -9147,6 +9170,7 @@
       "dlc_name": null,
       "manufacturer": "Toyota",
       "model": "JPN Taxi (Traffic)",
+      "obtainable": false,
       "rarity": "Common",
       "year": 2017
     },
