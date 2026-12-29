@@ -1,15 +1,304 @@
 {
   "schema": "fh6_vehicle_field_diff_v1",
-  "generated_at": "2026-12-28T19:28:51Z",
+  "generated_at": "2026-12-29T04:59:20Z",
   "previous_normalized_sha256": "e0cde0ff8bf339e54b7f3cfc95cda3511c857c02d4354299f2465b40e85ff8db",
-  "current_normalized_sha256": "e0cde0ff8bf339e54b7f3cfc95cda3511c857c02d4354299f2465b40e85ff8db",
-  "changed": false,
+  "current_normalized_sha256": "cdbafbee9d98a3cf22a96f013f15c7b818173d70a37532f96b1e64577fc5a0c7",
+  "changed": true,
   "counts": {
     "added": 0,
     "removed": 0,
-    "modified": 0
+    "modified": 24
   },
   "added": {},
   "removed": {},
-  "modified": {}
+  "modified": {
+    "1215": {
+      "name_before": "NUL_CAR_00",
+      "name_after": "NUL_CAR_00",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "2711": {
+      "name_before": "2010 Mazdaspeed 3 (Traffic)",
+      "name_after": "2010 Mazdaspeed 3 (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "2712": {
+      "name_before": "1992 Mitsubishi Galant VR-4 (Traffic)",
+      "name_after": "1992 Mitsubishi Galant VR-4 (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "2713": {
+      "name_before": "2014 Box Truck (Traffic)",
+      "name_after": "2014 Box Truck (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "2714": {
+      "name_before": "2014 Bus (Traffic)",
+      "name_after": "2014 Bus (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "2902": {
+      "name_before": "2018 Flatbed Truck (Traffic)",
+      "name_after": "2018 Flatbed Truck (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "2903": {
+      "name_before": "2005 Subaru Legacy B4 GT (Traffic)",
+      "name_after": "2005 Subaru Legacy B4 GT (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "3486": {
+      "name_before": "2012 Jeep Wrangler Rubicon (Traffic)",
+      "name_after": "2012 Jeep Wrangler Rubicon (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4124": {
+      "name_before": "2013 Mercedes-Benz G65 AMG (Traffic)",
+      "name_after": "2013 Mercedes-Benz G65 AMG (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4125": {
+      "name_before": "1994 Honda Acty (Traffic)",
+      "name_after": "1994 Honda Acty (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4126": {
+      "name_before": "2022 Honda e (Traffic)",
+      "name_after": "2022 Honda e (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4127": {
+      "name_before": "1995 Mitsubishi Pajero (Traffic)",
+      "name_after": "1995 Mitsubishi Pajero (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4128": {
+      "name_before": "2022 Subaru WRX (Traffic)",
+      "name_after": "2022 Subaru WRX (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4129": {
+      "name_before": "1997 Nissan Stagea (Traffic)",
+      "name_after": "1997 Nissan Stagea (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4216": {
+      "name_before": "1994 Honda Acty (RakuRaku Express)",
+      "name_after": "1994 Honda Acty (RakuRaku Express)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4250": {
+      "name_before": "1985 Toyota Sprinter (Touge Edition)",
+      "name_after": "1985 Toyota Sprinter (Touge Edition)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4251": {
+      "name_before": "2003 Honda S2000 (Touge Edition)",
+      "name_after": "2003 Honda S2000 (Touge Edition)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4252": {
+      "name_before": "1998 Subaru Impreza 22B (Touge Edition)",
+      "name_after": "1998 Subaru Impreza 22B (Touge Edition)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4260": {
+      "name_before": "2024 Nissan GT-R Nismo (Unobtainable)",
+      "name_after": "2024 Nissan GT-R Nismo (Unobtainable)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4261": {
+      "name_before": "1995 Porsche 911 GT2 (Unobtainable)",
+      "name_after": "1995 Porsche 911 GT2 (Unobtainable)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4263": {
+      "name_before": "2026 Toyota Scallop (Unobtainable)",
+      "name_after": "2026 Toyota Scallop (Unobtainable)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4303": {
+      "name_before": "2012 Nissan GT-R Black Edition R35 (Touge Edition)",
+      "name_after": "2012 Nissan GT-R Black Edition R35 (Touge Edition)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4332": {
+      "name_before": "2005 Toyota Crown Taxi (Traffic)",
+      "name_after": "2005 Toyota Crown Taxi (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    },
+    "4333": {
+      "name_before": "2017 Toyota JPN Taxi (Traffic)",
+      "name_after": "2017 Toyota JPN Taxi (Traffic)",
+      "fields": {
+        "obtainable": {
+          "old": null,
+          "new": false,
+          "old_missing": true,
+          "new_missing": false
+        }
+      }
+    }
+  }
 }
