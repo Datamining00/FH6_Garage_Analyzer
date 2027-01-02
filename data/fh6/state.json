@@ -1,12 +1,12 @@
 {
   "schema": "fh6_vehicle_sync_state_v1",
-  "last_run_at": "2027-01-01T16:56:54Z",
+  "last_run_at": "2027-01-02T03:43:41Z",
   "source_sha256": "ee784be236e8b8b94c82d7e0eeed0da1c41aded5e18a978d48838ab08779b21f",
   "normalized_sha256": "cdbafbee9d98a3cf22a96f013f15c7b818173d70a37532f96b1e64577fc5a0c7",
   "vehicle_count": 705,
   "last_snapshot": "data/fh6/snapshots/by-hash/cdbafbee9d98a3cf22a96f013f15c7b818173d70a37532f96b1e64577fc5a0c7.json",
-  "last_diff": "data/fh6/diffs/history/2027/01/01/165654Z.json",
-  "last_run": "data/fh6/runs/2027/01/01/165654Z.json",
+  "last_diff": "data/fh6/diffs/history/2027/01/02/034341Z.json",
+  "last_run": "data/fh6/runs/2027/01/02/034341Z.json",
   "diff_counts": {
     "added": 0,
     "removed": 0,

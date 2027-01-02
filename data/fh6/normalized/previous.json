@@ -1,20 +1,20 @@
 {
   "schema": "fh6_vehicle_normalized_snapshot_v1",
-  "generated_at": "2027-01-01T11:52:17Z",
+  "generated_at": "2027-01-01T16:56:54Z",
   "source": {
     "kind": "gist_mirror",
     "gist_id": "30fe44689fad7ba5e99e2381927b7730",
     "filename": "FH6_Vehicle_Data.json",
-    "source_sha256": "20f60bc41a0a769bc9c1b1efdaa69f880adc170e485c452d979f8d9ea724ff89"
+    "source_sha256": "ee784be236e8b8b94c82d7e0eeed0da1c41aded5e18a978d48838ab08779b21f"
   },
   "normalized_sha256": "cdbafbee9d98a3cf22a96f013f15c7b818173d70a37532f96b1e64577fc5a0c7",
   "vehicle_count": 705,
   "source_meta": {
     "updated_at": "2026-12-02",
     "program_update": {
-      "patch_date": "2026-11-29",
-      "version": "1.6.4",
-      "comment": "v1.6.4",
+      "patch_date": "2026-01-01",
+      "version": "1.6.4.2",
+      "comment": "v1.6.4.2",
       "download_url": "https://github.com/Datamining00/FH6_Garage_Analyzer/releases/latest"
     },
     "announcement": {
